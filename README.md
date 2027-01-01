@@ -14,7 +14,7 @@ pnpm build   # production build, also checks resume.json
 
 ## Host it with PM2
 
-[`ecosystem.config.mjs`](ecosystem.config.mjs) serves the production build at http://localhost:7080. Change the port there.
+[`ecosystem.config.mjs`](ecosystem.config.mjs) serves the production build at http://localhost:7083. Change the port there.
 
 ```bash
 pnpm build
