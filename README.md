@@ -12,6 +12,24 @@ pnpm dev     # http://localhost:3000
 pnpm build   # production build, also checks resume.json
 ```
 
+## Host it with PM2
+
+[`ecosystem.config.mjs`](ecosystem.config.mjs) serves the production build at http://localhost:7080. Change the port there.
+
+```bash
+pnpm build
+pm2 start ecosystem.config.mjs
+pm2 save      # remember it for the next `pm2 resurrect`
+```
+
+After editing the CV, rebuild and restart:
+
+```bash
+pnpm build && pm2 restart hostcv
+```
+
+It listens on 127.0.0.1 only, so other devices cannot reach it directly. Put a reverse proxy or tunnel in front of it, or remove the `--hostname` option to open it to your network.
+
 ## Update the CV
 
 Edit `src/data/resume.json`. The page title, description, icon and search engine data follow from it.
