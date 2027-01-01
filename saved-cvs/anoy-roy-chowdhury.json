@@ -1,0 +1,98 @@
+{
+  "name": "Anoy Roy Chowdhury",
+  "title": "Product Manager",
+  "contact": {
+    "location": "Kolkata, West Bengal, India",
+    "email": "anoyroyc3545@gmail.com",
+    "phone": "+(91) 6289347285",
+    "links": []
+  },
+  "sections": [
+    {
+      "heading": "About Me",
+      "text": "Founder, full-stack developer, and veteran of 20 hackathon wins. Proven track record of independently architecting, developing, and launching innovative products across Web3, AI, and productivity spaces."
+    },
+    {
+      "heading": "Professional Experience",
+      "experience": [
+        {
+          "company": "Deforge",
+          "location": "New York, NY",
+          "title": "Founder & CEO",
+          "start": "July 2025",
+          "end": "Present",
+          "highlights": [
+            "Built the product from the ground up and independently managed all aspects of the business, ranging from marketing to sales.",
+            "Launched Open Beta, achieving over 250 signups and 50,000 impressions, leading to 1,000+ active users.",
+            "Developed a node-based workflow builder to streamline agent orchestration, enhancing user experience.",
+            "Successfully shipped integrations with Notion, Airtable, HubSpot, and Google to expand functionality."
+          ]
+        },
+        {
+          "company": "DAOplomats",
+          "location": "Majuro, Marshall Islands",
+          "title": "Head of Product",
+          "start": "January 2025",
+          "end": "Present",
+          "highlights": [
+            "Leading the product development and execution of technical projects for DAOplomats.",
+            "Helping to build projects that facilitate governance and DAO participation."
+          ]
+        },
+        {
+          "company": "Reneverse.io",
+          "location": "Singapore",
+          "title": "Developer Community Marketing Specialist",
+          "titleSmallCaps": true,
+          "start": "July 2023",
+          "end": "September 2025",
+          "highlights": [
+            "Developed and executed marketing strategies to engage and grow the developer community.",
+            "Created compelling content, including blog posts, tutorials, motion videos, and technical documentation."
+          ]
+        },
+        {
+          "company": "Bankless DAO",
+          "location": "Remote",
+          "title": "Web3 Full Stack Developer",
+          "titleSmallCaps": true,
+          "start": "March 2023",
+          "end": "December 2023",
+          "highlights": [
+            "Developed and maintained TL-Bank, a decentralized NFT-based BANK(ERC-20) locking platform.",
+            "Worked on the development of the Frontend and Backend of the platform."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Education",
+      "education": [
+        {
+          "school": "NSHM College of Management and Technology",
+          "degree": "Bachelor of Technology",
+          "field": "BTech, Computer Science, Major in Computer Science",
+          "start": "2019",
+          "end": "2023"
+        }
+      ]
+    },
+    {
+      "heading": "Additional Information",
+      "list": [
+        {
+          "label": "Top Skills",
+          "text": "Project Management, Full Stack Development, Automation"
+        },
+        {
+          "label": "Technical Proficiencies",
+          "text": "JavaScript, Next.js, Solidity, Python, R, Machine Learning, TailwindCSS, Express, ThirdWeb, Ethers.js, Unity, Blender, After Effects, DaVinci Resolve, JIRA"
+        },
+        {
+          "label": "Certifications",
+          "text": "MTA: Introduction to Programming Using Python - Certified 2020, Cybersecurity Essentials, R Essentials, Machine Learning with Python, Build Your Own Chatbot"
+        }
+      ]
+    }
+  ]
+}

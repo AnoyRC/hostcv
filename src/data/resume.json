@@ -1,0 +1,111 @@
+{
+  "name": "Monideepa Deb",
+  "title": "Assistant Finance",
+  "contact": {
+    "location": "Dibrugarh, Assam",
+    "email": "monidipadeb53@gmail.com",
+    "phone": "8723898576",
+    "links": []
+  },
+  "sections": [
+    {
+      "heading": "About Me",
+      "text": "Detail-oriented finance assistant with experience in accounts payable and receivable, reconciliation, and financial reporting. Skilled in accounting software and Microsoft Office, with strong communication skills."
+    },
+    {
+      "heading": "Professional Experience",
+      "experience": [
+        {
+          "company": "Cygnett Hotels and Resorts Pvt Ltd",
+          "location": "Dibrugarh East, Assam",
+          "title": "Assistant Finance",
+          "start": "December 2025",
+          "end": "Present",
+          "highlights": [
+            "Maintain daily financial records, including ledger entries, vendor invoices, and payment vouchers.",
+            "Reconcile hotel revenue, cash, and bank transactions, and follow up on discrepancies.",
+            "Review guest billing and revenue entries in IDS FX1, the hotel's property management system.",
+            "Prepare daily revenue and expense reports for management.",
+            "Handle administrative work, including documentation, filing, and coordination with other departments."
+          ]
+        },
+        {
+          "company": "Riaansh Corporation",
+          "title": "Accounts Assistant",
+          "start": "2024",
+          "highlights": [
+            "Managed accounts payable and receivable, including invoice processing, payment approvals, and collections.",
+            "Prepared balance sheets, income and cash flow statements, and presented reports to senior management.",
+            "Reconciled bank statements, audited records for accuracy and compliance, and maintained internal controls."
+          ]
+        },
+        {
+          "company": "V.K Deorah & Co.",
+          "title": "Accounting Intern",
+          "start": "2023",
+          "highlights": [
+            "Entered financial data and helped prepare and analyze balance sheets and income statements.",
+            "Assisted auditors with documentation and helped with basic tax documentation and filing."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Education",
+      "education": [
+        {
+          "school": "Dibrugarh University",
+          "degree": "Master of Commerce",
+          "field": "Human Resource Management, 1st Class",
+          "start": "2021",
+          "end": "2023"
+        },
+        {
+          "school": "DHSK Commerce College",
+          "degree": "Bachelor of Commerce",
+          "field": "Accounting and Finance, 1st Class with Distinction",
+          "start": "2017",
+          "end": "2020"
+        }
+      ]
+    },
+    {
+      "heading": "Academic Projects",
+      "list": [
+        {
+          "label": "Employee Work-Life Balance (2023)",
+          "text": "Studied how working hours, workload, and culture affect employees."
+        },
+        {
+          "label": "Customer Preferences in Shopping Malls (2020)",
+          "text": "Analyzed customer perceptions and satisfaction."
+        },
+        {
+          "label": "Event Management System (2019)",
+          "text": "Studied event planning and women's entrepreneurship."
+        }
+      ]
+    },
+    {
+      "heading": "Additional Information",
+      "list": [
+        {
+          "label": "Top Skills",
+          "text": "Accounting, Bank Reconciliation, Ledger Maintenance, Office Management, IDS FX1"
+        },
+        {
+          "label": "Technical Proficiencies",
+          "text": "Tally ERP, Tally Prime, Excel, Microsoft Office"
+        },
+        {
+          "label": "Certifications",
+          "text": "Accounting with GST, Tally ERP, Advanced Excel, Diploma in Software Application"
+        },
+        {
+          "label": "Languages",
+          "text": "English, Hindi, Assamese, Bengali"
+        }
+      ]
+    }
+  ]
+}
